@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS General Training – Writing Task 2</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f1fbf9;
+  --card:#ffffff;
+  --blue:#0f2a44;
+  --blue-soft:#e6f0fb;
+  --blue-strong:#2563eb;
+  --green:#0f766e;
+  --green-soft:#e6fffa;
+  --border:#cfe8e3;
+  --text:#0b1f33;
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+header{
+  background:linear-gradient(90deg,var(--blue),var(--blue-strong));
+  color:#fff;
+  padding:28px;
+}
+header h1{
+  margin:0;
+  font-size:36px;
+  font-weight:900;
+}
+
+main{
+  max-width:1500px;
+  margin:26px auto;
+  padding:0 22px;
+  display:grid;
+  grid-template-columns:460px 1fr;
+  gap:26px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:22px;
+}
+
+h2{
+  margin:0 0 16px;
+  font-size:24px;
+  font-weight:900;
+  color:var(--blue);
+}
+
+/* ACCORDIONS */
+.info-box{
+  background:var(--blue-soft);
+  border:1px solid var(--border);
+  border-radius:22px;
+  margin-bottom:22px;
+}
+
+.info-box summary{
+  padding:16px 18px;
+  font-weight:900;
+  font-size:18px;
+  cursor:pointer;
+  list-style:none;
+  color:var(--blue);
+}
+.info-box summary::-webkit-details-marker{display:none;}
+.info-box summary::after{content:" ▾"; float:right;}
+.info-box[open] summary::after{content:" ▴";}
+
+.info-content{
+  padding:16px 20px 20px;
+  font-size:16px;
+  line-height:1.55;
+}
+
+/* SELECT */
+select{
+  width:100%;
+  padding:14px 18px;
+  font-size:18px;
+  border-radius:16px;
+  border:2px solid var(--blue);
+  margin-bottom:18px;
+}
+
+/* RESET */
+.reset-phrases{
+  width:100%;
+  padding:12px 18px;
+  border-radius:16px;
+  border:2px solid var(--green);
+  background:var(--green-soft);
+  font-weight:900;
+  font-size:16px;
+  cursor:pointer;
+  margin-bottom:18px;
+}
+
+/* PHRASES */
+details.phrase-box{
+  border:1px solid var(--border);
+  border-radius:18px;
+  background:var(--blue-soft);
+  margin-bottom:14px;
+}
+details.phrase-box summary{
+  padding:14px 18px;
+  font-weight:900;
+  font-size:17px;
+  cursor:pointer;
+  color:var(--blue);
+}
+details.phrase-box summary::-webkit-details-marker{display:none;}
+details.phrase-box summary::after{content:" ▾";}
+details.phrase-box[open] summary::after{content:" ▴";}
+
+.phrases{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:16px;
+  border-top:1px solid var(--border);
+}
+.phrases button{
+  padding:8px 16px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:#fff;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+}
+.phrases button:hover{background:var(--green-soft);}
+.phrases button:disabled{
+  background:#e5e7eb;
+  color:#64748b;
+  cursor:not-allowed;
+}
+
+/* TASK */
+.task-box{
+  background:linear-gradient(90deg,var(--blue-strong),#3b82f6);
+  color:#fff;
+  border-radius:22px;
+  padding:22px;
+  margin-bottom:18px;
+}
+.task-box h3{
+  margin:0 0 8px;
+  font-size:24px;
+  font-weight:900;
+}
+.task-text{
+  font-size:20px;
+  font-weight:700;
+}
+
+/* CONTROLS */
+.toolbar{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  margin-bottom:16px;
+}
+.timer{
+  font-weight:900;
+  font-size:18px;
+  color:var(--blue);
+}
+button.control{
+  background:var(--green-soft);
+  border:2px solid var(--green);
+  padding:10px 22px;
+  border-radius:18px;
+  font-weight:900;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* WRITING */
+textarea{
+  width:100%;
+  min-height:720px;
+  padding:22px;
+  font-size:20px;
+  line-height:1.65;
+  border-radius:20px;
+  border:1px solid var(--border);
+}
+textarea.flash{background:var(--green-soft);}
+
+.stats{
+  display:flex;
+  gap:24px;
+  font-size:18px;
+  margin-top:14px;
+}
+
+.encouragement{
+  margin-top:20px;
+  font-weight:900;
+  color:var(--green);
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>IELTS General Training – Writing Task 2</h1>
+</header>
+
+<main>
+
+<!-- LEFT -->
+<section class="card">
+
+<details class="info-box">
+<summary>📘 About this app</summary>
+<div class="info-content">
+This app helps you practise <strong>IELTS General Training – Writing Task 2</strong>
+at <strong>Band 7–8 level</strong>, focusing on clear opinions, development, and examples.
+</div>
+</details>
+
+<h2>Choose a Topic</h2>
+<select id="topicSelect"></select>
+
+<h2>Useful language</h2>
+<button id="resetPhrasesBtn" class="reset-phrases">Reset useful phrases</button>
+
+<!-- INTRODUCTIONS -->
+<details class="phrase-box" open><summary>Introductions</summary><div class="phrases">
+<button data-phrase="It is widely argued that ">It is widely argued that…</button>
+<button data-phrase="In recent years, there has been growing debate about ">
+In recent years, there has been growing debate about…</button>
+<button data-phrase="Many people believe that ">Many people believe that…</button>
+<button data-phrase="There is ongoing discussion about ">There is ongoing discussion about…</button>
+<button data-phrase="Opinions differ regarding ">Opinions differ regarding…</button>
+<button data-phrase="It is often claimed that ">It is often claimed that…</button>
+</div></details>
+
+<!-- BODY IDEAS -->
+<details class="phrase-box"><summary>Developing ideas</summary><div class="phrases">
+<button data-phrase="One important reason for this is ">One important reason for this is…</button>
+<button data-phrase="Another key factor to consider is ">Another key factor to consider is…</button>
+<button data-phrase="This is largely because ">This is largely because…</button>
+<button data-phrase="This means that ">This means that…</button>
+<button data-phrase="As a result, ">As a result,…</button>
+<button data-phrase="From a practical point of view, ">From a practical point of view,…</button>
+</div></details>
+
+<!-- EXAMPLES -->
+<details class="phrase-box"><summary>Giving examples</summary><div class="phrases">
+<button data-phrase="For example, ">For example,…</button>
+<button data-phrase="For instance, ">For instance,…</button>
+<button data-phrase="This can be seen in cases where ">This can be seen in cases where…</button>
+<button data-phrase="A clear example of this is ">A clear example of this is…</button>
+<button data-phrase="Such situations are common when ">Such situations are common when…</button>
+<button data-phrase="This is particularly evident in ">This is particularly evident in…</button>
+</div></details>
+
+<!-- CONTRAST -->
+<details class="phrase-box"><summary>Linking & contrast</summary><div class="phrases">
+<button data-phrase="However, ">However,…</button>
+<button data-phrase="On the other hand, ">On the other hand,…</button>
+<button data-phrase="In contrast, ">In contrast,…</button>
+<button data-phrase="Although this is true, ">Although this is true,…</button>
+<button data-phrase="Nevertheless, ">Nevertheless,…</button>
+<button data-phrase="Despite this, ">Despite this,…</button>
+</div></details>
+
+<!-- OPINION -->
+<details class="phrase-box"><summary>Giving your opinion</summary><div class="phrases">
+<button data-phrase="In my opinion, ">In my opinion,…</button>
+<button data-phrase="I strongly believe that ">I strongly believe that…</button>
+<button data-phrase="From my perspective, ">From my perspective,…</button>
+<button data-phrase="I would argue that ">I would argue that…</button>
+<button data-phrase="It seems to me that ">It seems to me that…</button>
+<button data-phrase="I am convinced that ">I am convinced that…</button>
+</div></details>
+
+<!-- CONCLUSION -->
+<details class="phrase-box"><summary>Concluding</summary><div class="phrases">
+<button data-phrase="In conclusion, ">In conclusion,…</button>
+<button data-phrase="To sum up, ">To sum up,…</button>
+<button data-phrase="Overall, I believe that ">Overall, I believe that…</button>
+<button data-phrase="Taking everything into account, ">Taking everything into account,…</button>
+<button data-phrase="For these reasons, ">For these reasons,…</button>
+<button data-phrase="In summary, it is clear that ">In summary, it is clear that…</button>
+</div></details>
+
+</section>
+
+<!-- RIGHT -->
+<section class="card">
+
+<details class="info-box">
+<summary>📐 Essay structure (Band 7–8)</summary>
+<div class="info-content">
+<ul>
+<li>Introduction – paraphrase + opinion</li>
+<li>Body paragraph 1 – idea → explanation → example</li>
+<li>Body paragraph 2 – idea → explanation → example</li>
+<li>Conclusion – restate opinion</li>
+</ul>
+</div>
+</details>
+
+<details class="info-box">
+<summary>🛠 How to use this app</summary>
+<div class="info-content">
+<ul>
+<li>Select a topic.</li>
+<li>Plan two main ideas.</li>
+<li>Use examples.</li>
+<li>Write 260–300 words.</li>
+<li>Check coherence and clarity.</li>
+</ul>
+</div>
+</details>
+
+<div class="task-box">
+<h3>Writing Task</h3>
+<div class="task-text" id="taskText"></div>
+</div>
+
+<div class="toolbar">
+<span class="timer">Timer ⏱ <span id="time">00:00</span></span>
+<button class="control" id="startBtn">Start</button>
+<button class="control" id="resetBtn">Reset</button>
+</div>
+
+<textarea id="essay" placeholder="Write your essay here. Leave a blank line between paragraphs."></textarea>
+
+<div class="stats">
+<div><strong>Words:</strong> <span id="wordCount">0</span></div>
+<div><strong>Paragraphs:</strong> <span id="paraCount">0</span>/4</div>
+</div>
+
+<div class="encouragement">
+Clear ideas, relevant examples, and accurate language lead to higher band scores.
+</div>
+
+</section>
+
+</main>
+
+<script>
+const topics=[
+"Education – Online learning","Health – Exercise habits","Technology – Work-life balance",
+"Work – Job satisfaction","Environment – Economic growth","Transport – Traffic congestion",
+"Media – Freedom vs control","Community – City vs small town","Family – Parenting styles",
+"Economy – Technology & jobs","Education – Practical skills","Health – Mental well-being",
+"Society – Volunteering","Technology – Social media","Government – Public spending"
+];
+
+const tasks=[
+"Some people believe online learning will replace classroom education. Do you agree or disagree?",
+"Many people do not exercise regularly. What are the reasons and solutions?",
+"Technology allows people to work anywhere, but it also increases stress. Discuss both views and give your opinion.",
+"Some people think job satisfaction is more important than salary. Do you agree or disagree?",
+"Some argue economic growth is more important than environmental protection. Discuss both views and give your opinion.",
+"Traffic congestion is a serious problem in many cities. What are the causes and solutions?",
+"Some people believe the media should be completely free. Others think some control is necessary. Discuss both views.",
+"Some people prefer living in big cities, while others prefer small towns. Which do you prefer and why?",
+"Many parents today are overly involved in their children’s lives. Is this a positive or negative development?",
+"Technology has replaced many jobs but also created new ones. Do the advantages outweigh the disadvantages?",
+"Schools should focus more on practical skills than academic subjects. Do you agree or disagree?",
+"Mental health problems are increasing in modern society. What are the causes and solutions?",
+"Some people believe volunteering should be compulsory. Do you agree or disagree?",
+"Social media has changed the way people communicate. Is this a positive or negative development?",
+"Governments should spend more money on public services than on defence. Do you agree or disagree?"
+];
+
+const select=document.getElementById("topicSelect");
+topics.forEach((t,i)=>{
+  const o=document.createElement("option");
+  o.value=i;
+  o.textContent=(i+1)+". "+t;
+  select.appendChild(o);
+});
+const taskText=document.getElementById("taskText");
+select.onchange=e=>taskText.textContent=tasks[e.target.value];
+select.dispatchEvent(new Event("change"));
+
+const essay=document.getElementById("essay");
+const wordCount=document.getElementById("wordCount");
+const paraCount=document.getElementById("paraCount");
+
+function updateStats(){
+  const t=essay.value.trim();
+  wordCount.textContent=t?t.split(/\s+/).length:0;
+  paraCount.textContent=t?t.split(/\n\s*\n/).filter(p=>p.trim()).length:0;
+}
+essay.oninput=updateStats;
+
+document.querySelectorAll(".phrases button").forEach(btn=>{
+  btn.onclick=()=>{
+    essay.value+=btn.dataset.phrase;
+    btn.disabled=true;
+    essay.classList.add("flash");
+    setTimeout(()=>essay.classList.remove("flash"),200);
+    updateStats();
+  };
+});
+document.getElementById("resetPhrasesBtn").onclick=()=>{
+  document.querySelectorAll(".phrases button").forEach(b=>b.disabled=false);
+};
+
+let sec=0,timer=null;
+const timeEl=document.getElementById("time");
+function renderTime(){
+  timeEl.textContent=
+    String(Math.floor(sec/60)).padStart(2,"0")+":"+
+    String(sec%60).padStart(2,"0");
+}
+document.getElementById("startBtn").onclick=()=>{
+  if(timer)return;
+  timer=setInterval(()=>{sec++;renderTime();},1000);
+};
+document.getElementById("resetBtn").onclick=()=>{
+  clearInterval(timer);timer=null;sec=0;renderTime();
+};
+renderTime();
+</script>
+
+</body>
+</html>
